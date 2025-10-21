@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forca PaGaMa</title>
+
+  <!-- Importa o CSS externo -->
+  <link rel="stylesheet" href="forca.css">
+</head>
+<body>
+  <h1>Forca PaGaMa</h1>
+
+  <!-- Estrutura da forca -->
+  <div id="hangman">
+    <div id="base" class="line"></div>
+    <div id="post" class="line"></div>
+    <div id="beam" class="line"></div>
+    <div id="rope" class="line"></div>
+    <div id="head"></div>
+    <div id="body"></div>
+    <div id="leftArm"></div>
+    <div id="rightArm"></div>
+    <div id="leftLeg"></div>
+    <div id="rightLeg"></div>
+  </div>
+
+  <!-- Palavra oculta -->
+  <div id="word"></div>
+
+  <!-- Teclado virtual -->
+  <div id="letters"></div>
+
+  <!-- Campo de tentativa -->
+  <div id="guessBox">
+    <input type="text" id="guessInput" placeholder="Adivinhar palavra..." maxlength="15" />
+    <button id="guessButton">Tentar</button>
+  </div>
+
+  <!-- Mensagem final -->
+  <div id="message"></div>
+
+  <!-- Importa o JavaScript externo -->
+  <script src="forca.js"></script>
+</body>
+</html>
